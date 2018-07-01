@@ -5,3 +5,7 @@ Welcome to the .vim wiki
 ##### mkdir .vim
 ##### cd .vim
 ##### git clone "https://github.com/ryanyun2010/.vim"
+##### mv vimrc .vimrc
+##### mv gvimrc .gvimrc
+##### mv .vimrc ~/.vimrc
+##### mv .gvimrc ~/.gvimrc
